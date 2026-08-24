@@ -1,9 +1,31 @@
 cff-version: 1.2.0
-title: EIX - Endogenous Inquiry Expansion
+message: "If you use this software, please cite the accompanying manuscript and the EIC foundation paper."
+
+title: "EIX - Endogenous Inquiry Expansion"
+
 authors:
-  - family-names: Akhtar
-    given-names: Mohammad Amir Khusru
+  - family-names: "Akhtar"
+    given-names: "Mohammad Amir Khusru"
+
 date-released: 2026-08-24
 license: Apache-2.0
-repository-code: https://github.com/Arithmetic-Power-Geometry/EIX
-message: If you use this software, please cite the accompanying manuscript and the EIC foundation paper.
+
+repository-code: "https://github.com/Arithmetic-Power-Geometry/EIX"
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Akhtar"
+      given-names: "Mohammad Amir Khusru"
+  title: "Beyond Fixed Information: Endogenous Construction of Inquiry Interfaces"
+  year: 2026
+  doi: "10.5281/zenodo.22077895"
+
+references:
+  - type: article
+    authors:
+      - family-names: "Akhtar"
+        given-names: "Mohammad Amir Khusru"
+    title: "Problem Frames as Computational States: A Theory of Endogenous Inquiry"
+    year: 2026
+    doi: "10.5281/zenodo.22064631"
