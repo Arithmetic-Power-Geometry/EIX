@@ -1,0 +1,37 @@
+name: Reproduce EIX
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Test
+        run: pytest -q
+      - name: Core benchmark
+        run: python -m eix.generate core results
+      - name: Scaling
+        run: python -m eix.generate scaling results
+      - name: Compute versus information
+        run: python -m eix.generate compute results
+      - name: Adversarial controls
+        run: python -m eix.generate adversarial results
+      - name: Phase transition
+        run: python -m eix.generate phase results
+      - name: Pareto sweep
+        run: python -m eix.generate pareto results
+      - name: Physics synthesis
+        run: python -m eix.generate science results
+      - name: Tables and figures
+        run: python -m eix.generate finalize results
+      - uses: actions/upload-artifact@v5
+        with:
+          name: eix-results
+          path: results/
