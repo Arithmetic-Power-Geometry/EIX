@@ -1,3 +1,0 @@
-Task,Exact syntax recovery,Semantic recovery,Mean construction depth,Mean candidates evaluated
-Q7 held-out log composition,1.0,1.0,3.0,10.0
-Q10 nested structural transfer,1.0,1.0,6.0,15.0
