@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: EIX - Endogenous Inquiry Expansion
+authors:
+  - family-names: Akhtar
+    given-names: Mohammad Amir Khusru
+date-released: 2026-08-24
+license: Apache-2.0
+repository-code: https://github.com/Arithmetic-Power-Geometry/EIX
+message: If you use this software, please cite the accompanying manuscript and the EIC foundation paper.
